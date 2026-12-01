@@ -1,0 +1,6 @@
+{
+  "name": "VoiceMate",
+  "description": "A multilingual, voice-first AI assistant designed for Indian users supporting English, Telugu, and mixed Telugu-English speech.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
